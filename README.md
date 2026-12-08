@@ -16,6 +16,26 @@
 
 ---
 
+## 界面实拍预览
+
+| PonForge 控制台（光功率 / 硬件卸载 / 端口矩阵） | 首次开箱 4 步商用向导 |
+|---|---|
+| ![PonForge 控制台](docs/screenshots/01-console.png) | ![开箱向导](docs/screenshots/02-wizard.png) |
+
+| 网络与 DNS · Airoha PPE 硬件加速 | 安全超频与烤机（U-Boot 防变砖闸门） |
+|---|---|
+| ![网络与 PPE](docs/screenshots/03-network-ppe.png) | ![超频烤机](docs/screenshots/04-overclock.png) |
+
+| 简洁防火墙与 FullCone NAT | USB 3.0 / Hub 轻 NAS 中心 |
+|---|---|
+| ![防火墙与转发](docs/screenshots/05-firewall.png) | ![USB 轻 NAS](docs/screenshots/06-nas-usb.png) |
+
+| 系统固件与 U-Boot 在线验签更新 |
+|---|
+| ![在线更新](docs/screenshots/07-ota-update.png) |
+
+---
+
 ## 二、全功能特性介绍
 
 1. **效率优先、纯硬件加速主干出口**：
