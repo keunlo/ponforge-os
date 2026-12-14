@@ -1,4 +1,6 @@
-# PonForge OS · Airoha AN7581 高效稳定定制 OpenWrt 固件
+> **褰撳墠鐗堟湰锛歏1.2锛?026-12-15锛?* 鈥?鏂板 **IPTV 鐢佃鏀寔**銆?>
+> **V1.2 鏂板**锛欼PTV 鐢佃閫忎紶 鈥斺€?鎶婅繍钀ュ晢鐨勭數瑙嗕笟鍔★紙鐙珛 VLAN锛夋ˉ鎺ュ埌鎸囧畾缃戝彛锛屾満椤剁洅鎻掍笂鍗崇湅鐩存挱銆傛敮鎸佸父瑙?VLAN 涓€閿～锛?3/45/46/59/85/102/103锛夈€?*鍏夊彛 VLAN 鑷姩鎺㈡祴**銆佸彲閫夌粍鎾?VLAN銆?80 绉掔‘璁ょ湅闂ㄧ嫍闃插け鑱斻€傞娆″埛鏈哄湪寮€绠卞悜瀵肩 4 姝ュ嵆鍙厤缃紝杩涚郴缁熷悗鍦ㄩ《绾ц彍鍗曘€屽揩鎹疯缃€嶄篃鑳介厤缃€?>
+> V1.1 鍐呭锛圶G-PON 鏂綉鑷剤銆丳PPoE MTU 1492銆乀elegram 淇銆丳onForge 鎺у埗鍙般€佸湪绾挎洿鏂般€佺晫闈㈤噸鍋氾級鍏ㄩ儴淇濈暀銆?# PonForge OS · Airoha AN7581 高效稳定定制 OpenWrt 固件
 
 > 本仓库 **仅发布编译成品系统镜像与签名校验文件（`.itb` / `.sig` / `SHA256SUMS`），不含源码**。  
 > 适用平台：**Airoha AN7581 系列 XG-PON 光猫 / 网关**（**Nokia XG-040G-MD 实机完整验证**；多机型同平台编译构建）。  
@@ -6,10 +8,7 @@
 
 ---
 
-> **褰撳墠鐗堟湰锛歏1.1锛?026-12-11锛?*
->
-> **V1.1 閲嶇偣**锛氣憼 XG-PON 鍋跺彂鏂綉鑷剤鐪嬮棬鐙?鈶?PPPoE MTU 淇 1484鈫?492 鈶?Telegram 瀹樻柟 DC 娈佃ˉ鍏ㄤ笌闀胯繛鎺ヤ繚鎶?鈶?procd 鏃犻檺閲嶅惎淇锛堣礋杞?2.45鈫?.7锛夆懁 PPE 纭欢鍔犻€熶笌杞彂瑙勫垯椤哄簭淇 鈶?澶囦唤鍖呬笅杞戒細璇濋壌鏉?鈶?鍏ㄦ柊鎺у埗鍙伴椤?+ 绉诲姩绔?娣辫壊妯″紡閫傞厤 鈶?鍐呯疆鍥轰欢鍦ㄧ嚎鏇存柊锛圧elease 鈫?涓嬭浇 鈫?楠岀 鈫?鍒峰啓锛夆懆 ttyd Web 缁堢淇銆?>
-> **鍗囩骇寤鸿**锛氭墍鏈?V1.1 鐢ㄦ埛寤鸿鍗囩骇锛堜笁涓柇缃?寮傚父绫婚棶棰樺凡淇級銆?
+
 ## 一、官方三件套仓库（软件 / 固件 / U-Boot 均已内置直达链接）
 
 | 组件 | 作用 | GitHub | Gitee 国内源 |
@@ -70,18 +69,18 @@
 
 | 设备型号 | 固件文件名（Release 附件） | 状态说明 |
 |---|---|---|
-| **Nokia XG-040G-MD (UBI)** | `PonForge-V1.1-xg040g-sysupgrade.itb` / `PonForge-V1.1-xg040g-recovery.itb` | ✅ **实机完整验证** |
-| **Nokia XG-040G-MD (USB-SFP)** | `PonForge-V1.1-nokia-xg-040g-md-ubi-usb-sfp-sysupgrade.itb` | 同平台编译（未实机） |
-| **Nokia XG-040G-TF (UBI)** | `PonForge-V1.1-nokia-xg-040g-tf-ubi-sysupgrade.itb` | 同平台编译（未实机） |
-| **FiberHome HG5382A** | `PonForge-V1.1-fiberhome-hg5382a-sysupgrade.itb` | 同平台编译（未实机） |
-| **FiberHome HG5585F (CT / CT-USB-SFP)** | `PonForge-V1.1-fiberhome-hg5585f-ct*-sysupgrade.itb` | 同平台编译（未实机） |
-| **FiberHome HG5585F (CU / CU-USB-SFP)** | `PonForge-V1.1-fiberhome-hg5585f-cu*-sysupgrade.itb` | 同平台编译（未实机） |
-| **FiberHome AN4475-G2** | `PonForge-V1.1-fiberhome-an4475-g2-sysupgrade.itb` | 同平台编译（未实机） |
-| **Gemtek XG2010G** | `PonForge-V1.1-gemtek-xg2010g-sysupgrade.itb` | 同平台编译（未实机） |
-| **Unionman UNG00A** | `PonForge-V1.1-unionman-ung00a-sysupgrade.itb` | 同平台编译（未实机） |
-| **ZNXT ZN504XG-D / ZN515XG-D** | `PonForge-V1.1-znxt-zn504xg-d-sysupgrade.itb` / `...zn515xg-d...` | 同平台编译（未实机） |
+| **Nokia XG-040G-MD (UBI)** | `PonForge-V1.2-xg040g-sysupgrade.itb` / `PonForge-V1.2-xg040g-recovery.itb` | ✅ **实机完整验证** |
+| **Nokia XG-040G-MD (USB-SFP)** | `PonForge-V1.2-nokia-xg-040g-md-ubi-usb-sfp-sysupgrade.itb` | 同平台编译（未实机） |
+| **Nokia XG-040G-TF (UBI)** | `PonForge-V1.2-nokia-xg-040g-tf-ubi-sysupgrade.itb` | 同平台编译（未实机） |
+| **FiberHome HG5382A** | `PonForge-V1.2-fiberhome-hg5382a-sysupgrade.itb` | 同平台编译（未实机） |
+| **FiberHome HG5585F (CT / CT-USB-SFP)** | `PonForge-V1.2-fiberhome-hg5585f-ct*-sysupgrade.itb` | 同平台编译（未实机） |
+| **FiberHome HG5585F (CU / CU-USB-SFP)** | `PonForge-V1.2-fiberhome-hg5585f-cu*-sysupgrade.itb` | 同平台编译（未实机） |
+| **FiberHome AN4475-G2** | `PonForge-V1.2-fiberhome-an4475-g2-sysupgrade.itb` | 同平台编译（未实机） |
+| **Gemtek XG2010G** | `PonForge-V1.2-gemtek-xg2010g-sysupgrade.itb` | 同平台编译（未实机） |
+| **Unionman UNG00A** | `PonForge-V1.2-unionman-ung00a-sysupgrade.itb` | 同平台编译（未实机） |
+| **ZNXT ZN504XG-D / ZN515XG-D** | `PonForge-V1.2-znxt-zn504xg-d-sysupgrade.itb` / `...zn515xg-d...` | 同平台编译（未实机） |
 
-> 注：以上其他机型均由同一套 Airoha AN7581 代码树按各自 DTS 板级配置打包构建，各包独立配套 `.sig` 与 `SHA256SUMS`（打包于 `PonForge-V1.1-sigs.tar.gz`）。**仅 Nokia XG-040G-MD 经过实机光口/超频/救砖全流程实测；其余机型请在充分备份原机闪存后测试使用。**
+> 注：以上其他机型均由同一套 Airoha AN7581 代码树按各自 DTS 板级配置打包构建，各包独立配套 `.sig` 与 `SHA256SUMS`（打包于 `PonForge-V1.2-sigs.tar.gz`）。**仅 Nokia XG-040G-MD 经过实机光口/超频/救砖全流程实测；其余机型请在充分备份原机闪存后测试使用。**
 
 ---
 
