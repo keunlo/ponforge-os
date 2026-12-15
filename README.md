@@ -4,10 +4,11 @@
 > 适用平台：**Airoha AN7581 系列 XG-PON 光猫 / 网关**（**Nokia XG-040G-MD 实机完整验证**；多机型同平台编译构建）。  
 > 默认后台：`http://192.168.1.1`（出厂空配置开箱即跳商用 5 步向导，无任何预设私人数据）。
 
-> **当前版本：V1.3（2026-12-15）** — IPTV 功能做全：机顶盒透传 + 内网组播转单播。
+> **当前版本：V1.4（2026-12-16）** — IPTV 全面收口：默认关闭、可跳过、零占用；一条订阅地址 + 小白使用指南。
 >
-> **V1.3 新增**：内网设备看直播（msd_lite 把组播转成 HTTP 单播，播放器导入 M3U 即可）、三种用途模式（机顶盒 / 内网 / 两者）、频道列表与 M3U 导出、四种 IPTV 接入方式（DHCP / IPTV 拨号 / 静态 / 不收地址）、强制 IGMPv2 兼容开关、分项自检。同时修复 PPPoE MTU 回落 1484（现稳定 1492）。
-
+> **V1.4 新增**：IPTV 默认关闭（不启用时 msd_lite / igmpproxy 都不启动，零占用；向导第 4 步可跳过、关闭态隐藏输入项）；新增播放器订阅地址 `http://<路由器IP>/cgi-bin/iptv-m3u`；新增新手使用指南 `docs/iptv-guide.md`（电视盒子 / Windows / Mac / 安卓）；吸收社区方案经验：专网不抢默认路由/DNS、DHCP 准入身份（STBID / option60）、8 步分步自检；去掉 igmpproxy 常驻进程。
+>
+> 历史内容全部保留：内网组播转单播（V1.3）、XG-PON 断网自愈、PPPoE MTU 1492、控制台、在线更新等。
 ---
 
 > **使用文档**：[IPTV 新手使用指南（电视盒子 / Windows / Mac）](https://github.com/keunlo/ponforge-os/blob/main/docs/iptv-guide.md) ｜ 国内：<https://gitee.com/th-one/ponforge-os/blob/main/docs/iptv-guide.md>
@@ -71,18 +72,18 @@
 
 | 设备型号 | 固件文件名（Release 附件） | 状态说明 |
 |---|---|---|
-| **Nokia XG-040G-MD (UBI)** | `PonForge-V1.3-xg040g-sysupgrade.itb` / `PonForge-V1.3-xg040g-recovery.itb` | ✅ **实机完整验证** |
-| **Nokia XG-040G-MD (USB-SFP)** | `PonForge-V1.3-nokia-xg-040g-md-ubi-usb-sfp-sysupgrade.itb` | 同平台编译（未实机） |
-| **Nokia XG-040G-TF (UBI)** | `PonForge-V1.3-nokia-xg-040g-tf-ubi-sysupgrade.itb` | 同平台编译（未实机） |
-| **FiberHome HG5382A** | `PonForge-V1.3-fiberhome-hg5382a-sysupgrade.itb` | 同平台编译（未实机） |
-| **FiberHome HG5585F (CT / CT-USB-SFP)** | `PonForge-V1.3-fiberhome-hg5585f-ct*-sysupgrade.itb` | 同平台编译（未实机） |
-| **FiberHome HG5585F (CU / CU-USB-SFP)** | `PonForge-V1.3-fiberhome-hg5585f-cu*-sysupgrade.itb` | 同平台编译（未实机） |
-| **FiberHome AN4475-G2** | `PonForge-V1.3-fiberhome-an4475-g2-sysupgrade.itb` | 同平台编译（未实机） |
-| **Gemtek XG2010G** | `PonForge-V1.3-gemtek-xg2010g-sysupgrade.itb` | 同平台编译（未实机） |
-| **Unionman UNG00A** | `PonForge-V1.3-unionman-ung00a-sysupgrade.itb` | 同平台编译（未实机） |
-| **ZNXT ZN504XG-D / ZN515XG-D** | `PonForge-V1.3-znxt-zn504xg-d-sysupgrade.itb` / `...zn515xg-d...` | 同平台编译（未实机） |
+| **Nokia XG-040G-MD (UBI)** | `PonForge-V1.4-xg040g-sysupgrade.itb` / `PonForge-V1.4-xg040g-recovery.itb` | ✅ **实机完整验证** |
+| **Nokia XG-040G-MD (USB-SFP)** | `PonForge-V1.4-nokia-xg-040g-md-ubi-usb-sfp-sysupgrade.itb` | 同平台编译（未实机） |
+| **Nokia XG-040G-TF (UBI)** | `PonForge-V1.4-nokia-xg-040g-tf-ubi-sysupgrade.itb` | 同平台编译（未实机） |
+| **FiberHome HG5382A** | `PonForge-V1.4-fiberhome-hg5382a-sysupgrade.itb` | 同平台编译（未实机） |
+| **FiberHome HG5585F (CT / CT-USB-SFP)** | `PonForge-V1.4-fiberhome-hg5585f-ct*-sysupgrade.itb` | 同平台编译（未实机） |
+| **FiberHome HG5585F (CU / CU-USB-SFP)** | `PonForge-V1.4-fiberhome-hg5585f-cu*-sysupgrade.itb` | 同平台编译（未实机） |
+| **FiberHome AN4475-G2** | `PonForge-V1.4-fiberhome-an4475-g2-sysupgrade.itb` | 同平台编译（未实机） |
+| **Gemtek XG2010G** | `PonForge-V1.4-gemtek-xg2010g-sysupgrade.itb` | 同平台编译（未实机） |
+| **Unionman UNG00A** | `PonForge-V1.4-unionman-ung00a-sysupgrade.itb` | 同平台编译（未实机） |
+| **ZNXT ZN504XG-D / ZN515XG-D** | `PonForge-V1.4-znxt-zn504xg-d-sysupgrade.itb` / `...zn515xg-d...` | 同平台编译（未实机） |
 
-> 注：以上其他机型均由同一套 Airoha AN7581 代码树按各自 DTS 板级配置打包构建，各包独立配套 `.sig` 与 `SHA256SUMS`（打包于 `PonForge-V1.3-sigs.tar.gz`）。**仅 Nokia XG-040G-MD 经过实机光口/超频/救砖全流程实测；其余机型请在充分备份原机闪存后测试使用。**
+> 注：以上其他机型均由同一套 Airoha AN7581 代码树按各自 DTS 板级配置打包构建，各包独立配套 `.sig` 与 `SHA256SUMS`（打包于 `PonForge-V1.4-sigs.tar.gz`）。**仅 Nokia XG-040G-MD 经过实机光口/超频/救砖全流程实测；其余机型请在充分备份原机闪存后测试使用。**
 
 ---
 
