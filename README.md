@@ -1,6 +1,6 @@
 # PonForge OS · Airoha AN7581 高效稳定定制 OpenWrt 固件
 
-> 本仓库 **仅发布编译成品系统镜像与签名校验文件（`.itb` / `.sig` / `SHA256SUMS`），不含源码**。  
+> 本仓库 **发布编译成品系统镜像、签名校验文件（`.itb` / `.sig` / `SHA256SUMS`）与使用文档（`docs/`），不含源码**。  
 > 适用平台：**Airoha AN7581 系列 XG-PON 光猫 / 网关**（**Nokia XG-040G-MD 实机完整验证**；多机型同平台编译构建）。  
 > 默认后台：`http://192.168.1.1`（出厂空配置开箱即跳商用 5 步向导，无任何预设私人数据）。
 
@@ -9,6 +9,8 @@
 > **V1.3 新增**：内网设备看直播（msd_lite 把组播转成 HTTP 单播，播放器导入 M3U 即可）、三种用途模式（机顶盒 / 内网 / 两者）、频道列表与 M3U 导出、四种 IPTV 接入方式（DHCP / IPTV 拨号 / 静态 / 不收地址）、强制 IGMPv2 兼容开关、分项自检。同时修复 PPPoE MTU 回落 1484（现稳定 1492）。
 
 ---
+
+> **使用文档**：[IPTV 新手使用指南（电视盒子 / Windows / Mac）](https://github.com/keunlo/ponforge-os/blob/main/docs/iptv-guide.md) ｜ 国内：<https://gitee.com/th-one/ponforge-os/blob/main/docs/iptv-guide.md>
 ## 一、官方三件套仓库（软件 / 固件 / U-Boot 均已内置直达链接）
 
 | 组件 | 作用 | GitHub | Gitee 国内源 |
