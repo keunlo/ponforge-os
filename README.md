@@ -28,11 +28,13 @@
 
 ## 界面实拍预览
 
-| PonForge 控制台（光功率 / 硬件卸载 / 端口矩阵） | 首次开箱 5 步商用向导 |
-|---|---|
-| ![PonForge 控制台](docs/screenshots/01-console.png) | ![开箱向导](docs/screenshots/02-wizard.png) |
+> 全部页面在实机（Nokia XG-040G-MD · PonForge OS V1.9）以 **Apple 浅色主题** 截取；部分敏感信息已打码。
 
-| 网络与 DNS · Airoha PPE 硬件加速 | 安全超频与烤机（U-Boot 防变砖闸门） |
+| PonForge 控制台（光猫拓扑 / PPE 加速 / 五仪表 / CPU 实时卡） | 状态概览（系统 / 内存 / 进度条 · Apple 卡片） |
+|---|---|
+| ![PonForge 控制台](docs/screenshots/01-console.png) | ![状态概览](docs/screenshots/02-overview.png) |
+
+| 网络与 DNS（PPE 硬件加速 / DNS 诊断 / NTP） | 安全超频与烤机（U-Boot 防变砖闸门） |
 |---|---|
 | ![网络与 PPE](docs/screenshots/03-network-ppe.png) | ![超频烤机](docs/screenshots/04-overclock.png) |
 
@@ -40,33 +42,21 @@
 |---|---|
 | ![防火墙与转发](docs/screenshots/05-firewall.png) | ![USB 轻 NAS](docs/screenshots/06-nas-usb.png) |
 
-| 系统固件与 U-Boot 在线验签更新 |
+| 系统固件与 U-Boot 在线验签更新 | 游戏机屏蔽（PS / Switch / Xbox / Steam / Epic） |
+|---|---|
+| ![在线更新](docs/screenshots/07-ota-update.png) | ![游戏机屏蔽](docs/screenshots/08-gameblock.png) |
+
+| IPTV 电视 · 一键全自动直播（207 频道） | WireGuard 隧道可视化（密钥 / 端点已打码） |
+|---|---|
+| ![IPTV 电视](docs/screenshots/09-iptv.png) | ![WireGuard](docs/screenshots/10-wireguard.png) |
+
+| 内网工具箱（WoL / 测速 / DNS / KMS · 设备列表已打码） | 交换机面板（2.5G LAN / PON 端口计数） |
+|---|---|
+| ![内网工具箱](docs/screenshots/11-toolbox.png) | ![交换机面板](docs/screenshots/12-switch.png) |
+
+| 深色模式（Apple 深色主题 · 右上角一键切换） |
 |---|
-| ![在线更新](docs/screenshots/07-ota-update.png) |
-
-| 状态概览（光猫 / PON · CPU 实时负载） | 游戏机屏蔽（PS / Switch / Xbox / Steam / Epic） |
-|---|---|
-| ![状态概览](docs/screenshots/08-overview.png) | ![游戏机屏蔽](docs/screenshots/09-gameblock.png) |
-
-| WireGuard 隧道可视化 | IPTV 电视 · 一键全自动直播 |
-|---|---|
-| ![WireGuard](docs/screenshots/10-wireguard.png) | ![IPTV 电视](docs/screenshots/11-iptv.png) |
-
-| 内网工具箱（WoL / 测速 / DNS / KMS） | 深色模式（Apple 深色主题） |
-|---|---|
-| ![内网工具箱](docs/screenshots/12-toolbox.png) | ![深色模式](docs/screenshots/13-dark-mode.png) |
-
-| 状态概览（光猫 / PON · CPU 实时负载） | 游戏机屏蔽（PS / Switch / Xbox / Steam / Epic） |
-|---|---|
-| ![状态概览](docs/screenshots/08-overview.png) | ![游戏机屏蔽](docs/screenshots/09-gameblock.png) |
-
-| WireGuard 隧道可视化 | IPTV 电视 · 一键全自动直播 |
-|---|---|
-| ![WireGuard](docs/screenshots/10-wireguard.png) | ![IPTV 电视](docs/screenshots/11-iptv.png) |
-
-| 内网工具箱（WoL / 测速 / DNS / KMS） | 深色模式（Apple 深色主题） |
-|---|---|
-| ![内网工具箱](docs/screenshots/12-toolbox.png) | ![深色模式](docs/screenshots/13-dark-mode.png) |
+| ![深色模式](docs/screenshots/13-dark-mode.png) |
 
 ---
 
