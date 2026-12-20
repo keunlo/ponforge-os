@@ -110,5 +110,31 @@
 
 ---
 
+---
+
+## 🆘 自救一条命令（系统进不去时）
+
+**① 已刷 V1.9、还没重启、SSH 还能进** —— 在路由器 SSH（root）执行：
+
+```sh
+wget -qO- https://gitee.com/th-one/ponforge-os/raw/main/rescue/ponforge-v1.9.1-rescue.sh | sh
+```
+> 自动：备份到 `/tmp/pf-rescue-*` → 清启动闸门 `oc_pending` → 下载并升级 U-Boot FIP 到 V1.9.1（只写 UBI `fip` 卷、回读校验）→ 检查 BL2/UBI 卷；全过提示可 `reboot`。  
+> 演练 `PF_DRY=1`、不升 FIP `PF_NO_FIP=1`、自动重启 `PF_REBOOT=1`。国际源：`raw.githubusercontent.com/keunlo/ponforge-os/main/rescue/ponforge-v1.9.1-rescue.sh`。
+
+**② 系统进不去、但 Web U-Boot 还能进（`http://192.168.1.1`）** —— 在**电脑**上执行：
+
+Windows（PowerShell）：
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -Command "iwr -UseBasicParsing 'https://gitee.com/th-one/ponforge-os/raw/main/rescue/ponforge-v1.9.1-web-rescue.ps1' -OutFile \"$env:TEMP\pf-web-rescue.ps1\"; & \"$env:TEMP\pf-web-rescue.ps1\""
+```
+Linux / macOS / WSL：
+```sh
+curl -fsSL https://gitee.com/th-one/ponforge-os/raw/main/rescue/ponforge-v1.9.1-web-rescue.sh | bash
+```
+> 自动：确认 MD 机型 → 下载并 SHA256 校验 BL2 + FIP(V1.9.1) + OS(V1.9) → 重建 UBI → 写 BL2 → 写 FIP → 写固件 → 重启。  
+> 需要电脑网线插 1G LAN 口；`-Dry`/`PF_DRY=1` 只下载校验；⚠️ 重建 UBI 会清空配置 / ri / bosa / 出厂 MAC，先备份。  
+> 国际源：把 `gitee.com/th-one/.../raw/main/` 换成 `raw.githubusercontent.com/keunlo/ponforge-os/main/`；说明见 `rescue/README.md` 与 `docs/10_救砖指南.md` §2.6 / §2.7。
+
 ## 四、交流与反馈
 - QQ 群：`278338957`
